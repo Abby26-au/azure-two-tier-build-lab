@@ -4,8 +4,7 @@ A hands-on lab: I built a web tier and a private database tier in one Azure virt
 
 **Security goal:** the database server has no public IP, so the internet has no direct path to it.
 
-## 🎥 Video Walkthrough
-[▶️ Watch the walkthrough on Loom](https://www.loom.com/share/b0554f2eb69346408220014a7a0b5a0a)
+ 
 
 ## 📐 Architecture
 
